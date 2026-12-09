@@ -1,0 +1,7 @@
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.zishanstudio.nihonify",
+        "sha256_cert_fingerprints": ["FF:51:5A:CC:A5:F1:43:35:2E:FD:4B:20:23:C9:45:AF:35:D8:D0:81:B1:E7:2E:70:39:C8:68:5B:6B:C4:CD:21"]
+      }
+    }]
